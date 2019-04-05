@@ -48,7 +48,7 @@ Supportability
 
 
 Implementation
-
+1. We will work on Android studio.
 
 Interface
 
@@ -79,3 +79,5 @@ User interface—navigational paths and screen mock-ups
 
 Glossary
 
+
+***
