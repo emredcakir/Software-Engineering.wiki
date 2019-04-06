@@ -1,9 +1,8 @@
-### Introduction
-
-People in this project follow the status of their vehicles, accident reports and track changes.People follow step by step through this project.
+### **INTRODUCTION**
 
 Purpose of the system
 
+People in this project follow the status of their vehicles, accident reports and track changes.People follow step by step through this project.
 
 Scope of the system
 
