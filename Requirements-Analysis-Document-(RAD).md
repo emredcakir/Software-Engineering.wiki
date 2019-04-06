@@ -1,6 +1,6 @@
 ### **INTRODUCTION**
 
-Purpose of the system
+## **Purpose of the system**
 
 People in this project follow the status of their vehicles, accident reports and track changes.People follow step by step through this project.
 
