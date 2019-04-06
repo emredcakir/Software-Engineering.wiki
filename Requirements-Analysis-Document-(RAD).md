@@ -13,8 +13,32 @@ People have to download the application and register this application on their m
 The main objective in this application is that people follow their vehicles without any problems.The criterion is that customers should be patient and they decide as a result of our recommendations.
 
 
+### **Definitions, acronyms, and abbreviations**
 
-Definitions, acronyms, and abbreviations
+**`Sign Up`**
+
+Customers become members of the system by using their names, surnames and  car license plates.
+
+**`Login`**
+
+Customers login the application.
+
+**`Guest`**
+
+People only see the program in order to examine.
+
+**`Home Page`**
+
+To access the home page of the application.
+
+**`Contact`**
+
+To access contact page about center.
+
+**`Producer Info Page`**
+
+Producer enters the status of the customers' vehicles.
+
 
 
 References
