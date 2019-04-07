@@ -41,13 +41,13 @@ Producer enters the status of the customers' vehicles.
 
 
 
-# **V.References**
+## **V.References**
 ### **1.** [android guide](https://developer.android.com/studio/intro/?gclid=Cj0KCQjwnKHlBRDLARIsAMtMHDFkAs12ovUhasHo1x5HqcisPIbE2GSu0d7bw1769dTw7uYCmgyfcyYaAi0rEALw_wcB)
 ### **2.** [codementor guide](https://www.codementor.io/android-studio-experts)
 ### **3.** [androidauthority guide](https://www.androidauthority.com/android-studio-tutorial-beginners-637572/)
 ### **4.** [javaworld guide](https://www.javaworld.com/blog/android-studio-for-beginners/)
 
-# **Current system**
+# **2. Current system**
    The project is about auto spare parts used java with android.
 
 Proposed system
@@ -59,23 +59,24 @@ Overview
 Functional requirements
 
 
-Non functional requirements
+## iii. Non functional requirements
+* The program shall be redirect to the page after selecting the user.
+* The program shall be makes navigation through to social media.
+### a. Usability
+* Important parts of the program are not yet ready for testing.
+
+### b. Reliability
+* The program has not yet come to the test stage until it is completely ready.
+
+### c. Performance
+* The system performance is good for now.
 
 
-Usability
+### d. Supportability
+* It can run on every android mobile phones.
 
-
-Reliability
-
-
-Performance
-
-
-Supportability
-
-
-Implementation
-1. We will work on Android studio.
+### e. Implementation
+* We will work on Android studio.
 
 Interface
 
