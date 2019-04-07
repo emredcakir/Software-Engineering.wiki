@@ -46,6 +46,7 @@ Producer enters the status of the customers' vehicles.
 [codementor guide](https://www.codementor.io/android-studio-experts)
 [androidauthority guide](https://www.androidauthority.com/android-studio-tutorial-beginners-637572/)
 [javaworld guide](https://www.javaworld.com/blog/android-studio-for-beginners/)
+
 Current system
 
 
