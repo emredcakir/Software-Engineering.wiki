@@ -98,9 +98,11 @@ Use case model
 
 Object model
 
+[![AP2vR.jpg](https://i.imgyukle.com/2019/04/07/AP2vR.jpg)](https://imgyukle.com/i/AP2vR)
 
 Dynamic model
 
+[![APU6e.jpg](https://i.imgyukle.com/2019/04/07/APU6e.jpg)](https://imgyukle.com/i/APU6e)
 
 User interface—navigational paths and screen mock-ups
 
