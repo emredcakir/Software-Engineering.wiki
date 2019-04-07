@@ -122,26 +122,21 @@ Packaging
 
 Legal
 
+* No Legal actions.
 
-System models
+## **System models**
 
 
-Scenarios
-
-Use case model
+## **Use case model**
 
 [![AP1At.jpg](https://i.imgyukle.com/2019/04/07/AP1At.jpg)](https://imgyukle.com/i/AP1At)
 
-Object model
 
 
 
-Dynamic model
+## **User interface—navigational paths and screen mock-ups**
 
-
-
-User interface—navigational paths and screen mock-ups
-
+[![AP2vR.jpg](https://i.imgyukle.com/2019/04/07/AP2vR.jpg)](https://imgyukle.com/i/AP2vR)
 
 Glossary
 
