@@ -57,9 +57,9 @@ Users can look for parts they want
 ## **V.References**
 
  1. https://developer.android.com/studio/intro/?gclid=Cj0KCQjwnKHlBRDLARIsAMtMHDFkAs12ovUhasHo1x5HqcisPIbE2GSu0d7bw1769dTw7uYCmgyfcyYaAi0rEALw_wcB
-2. (https://www.codementor.io/android-studio-experts)
-3. (https://www.androidauthority.com/android-studio-tutorial-beginners-637572/)
- 4. (https://www.javaworld.com/blog/android-studio-for-beginners/)
+2. https://www.codementor.io/android-studio-experts
+3. https://www.androidauthority.com/android-studio-tutorial-beginners-637572/
+ 4. https://www.javaworld.com/blog/android-studio-for-beginners/
 
 # **2. Current system**
    The project is about auto spare parts used java with android.
