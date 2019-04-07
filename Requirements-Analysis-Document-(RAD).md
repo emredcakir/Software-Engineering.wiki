@@ -1,14 +1,14 @@
-### **INTRODUCTION**
+# **1. INTRODUCTION**
 
-## **Purpose of the system**
+## **i. Purpose of the system**
 
 People in this project follow the status of their vehicles, accident reports and track changes.People follow step by step through this project.
 
-## Scope of the system
+## ii. Scope of the system
 
 People have to download the application and register this application on their mobile phones.They follow the work done or will be done. They can communicate with us if they see a negative situation.
 
-## **Objectives and success criteria of the project**
+## **iii. Objectives and success criteria of the project**
 
 The main objective in this application is that people follow their vehicles without any problems.The criterion is that customers should be patient and they decide as a result of our recommendations.
 
@@ -41,14 +41,14 @@ Producer enters the status of the customers' vehicles.
 
 
 
-### **References**
+# **V.References**
 ### **1.** [android guide](https://developer.android.com/studio/intro/?gclid=Cj0KCQjwnKHlBRDLARIsAMtMHDFkAs12ovUhasHo1x5HqcisPIbE2GSu0d7bw1769dTw7uYCmgyfcyYaAi0rEALw_wcB)
 ### **2.** [codementor guide](https://www.codementor.io/android-studio-experts)
 ### **3.** [androidauthority guide](https://www.androidauthority.com/android-studio-tutorial-beginners-637572/)
-### **4.**[javaworld guide](https://www.javaworld.com/blog/android-studio-for-beginners/)
+### **4.** [javaworld guide](https://www.javaworld.com/blog/android-studio-for-beginners/)
 
-Current system
-
+# **Current system**
+   The project is about auto spare parts used java with android.
 
 Proposed system
 
