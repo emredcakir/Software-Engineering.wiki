@@ -114,13 +114,13 @@ Users can look for parts they want
 ### e. Implementation
 * We will work on Android studio + Java
 
-Interface
+### f.Interface
 
 
-Packaging
+### g.Packaging
 
 
-Legal
+### h.Legal
 
 * No Legal actions.
 
