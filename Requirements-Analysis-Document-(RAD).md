@@ -94,7 +94,7 @@ Scenarios
 
 Use case model
 
-![](https://i.hizliresim.com/6az3gP.jpg)
+[![AP1At.jpg](https://i.imgyukle.com/2019/04/07/AP1At.jpg)](https://imgyukle.com/i/AP1At)
 
 Object model
 
