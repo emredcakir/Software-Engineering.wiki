@@ -92,9 +92,9 @@ System models
 
 Scenarios
 
-
 Use case model
 
+![](https://i.hizliresim.com/6az3gP.jpg)
 
 Object model
 
