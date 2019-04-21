@@ -27,6 +27,43 @@ We use Andorid Studio for the interface.
 
 
 ### iii. Definitions, acronyms, and abbreviations
+
+_**Sign Up**_
+
+Customers become members of the system by using their names, surnames and car license plates.
+
+_**Login**_
+
+Customers login to the application.
+
+_**Guest**_
+
+People only see the program in order to examine.
+
+_**Main Page**_
+
+To access the start page of the application.
+
+_**Contact**_
+
+To access contact page about the company.
+
+_**Mechanic**_
+
+Users Check previous work on mechanic
+
+_**Paint Job**_
+
+Users Check previous work on Paint jobs.
+
+_**Electronic**_
+
+Users Check previous work on electonics
+
+_**Parts**_
+
+Users can look for parts they want
+
 ### iv. References
 ### v. Overview
 # 2. Current software architecture
