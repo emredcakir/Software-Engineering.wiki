@@ -1,6 +1,31 @@
 # 1. Introduction
 ### i. Purpose of the system
+
+Purpose of our project is for people to look at the car company.Check Previous work, look at what discounts are available, Mail the company , and all sort of communication.
+
 ### ii. Design goals
+
+**Usability**
+
+Our implementation will be on Android Studio. There will be a simple and intelligible interface in the design side of the project. 
+
+**Interface**
+
+People can easily access everything in the interface.It will be a button of everything needed.People can choose what they want to do.
+
+**Performance**
+
+The system's performance on the design side is stable and well-functioning.
+
+**Supportability**
+
+The system will be supported by every Android Operating Systems
+
+**Implementation**
+
+We use Andorid Studio for the interface.
+
+
 ### iii. Definitions, acronyms, and abbreviations
 ### iv. References
 ### v. Overview
