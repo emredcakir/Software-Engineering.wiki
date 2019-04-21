@@ -65,6 +65,15 @@ _**Parts**_
 Users can look for parts they want
 
 ### iv. References
+
+1.https://developer.android.com/studio/intro/?gclid=Cj0KCQjwnKHlBRDLARIsAMtMHDFkAs12ovUhasHo1x5HqcisPIbE2GSu0d7bw1769dTw7uYCmgyfcyYaAi0rEALw_wcB
+
+2.https://www.codementor.io/android-studio-experts
+
+3.https://www.androidauthority.com/android-studio-tutorial-beginners-637572/
+
+4.https://www.javaworld.com/blog/android-studio-for-beginners/
+
 ### v. Overview
 # 2. Current software architecture
    Our Application is going to work on Android Devices.It is being built on Android Studio and uses Databases.
