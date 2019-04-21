@@ -74,7 +74,10 @@ Users can look for parts they want
 
 4.https://www.javaworld.com/blog/android-studio-for-beginners/
 
-### v. Overview
+### V. Overview
+
+This document has 5 sections. First one is introduction section which includes purpose , overview of document and motivation of the project. The second one is design goals. The third one is that abbreviations. The fourth section is our references.
+
 # 2. Current software architecture
    Our Application is going to work on Android Devices.It is being built on Android Studio and uses Databases.
 # 3. Proposed software architecture
