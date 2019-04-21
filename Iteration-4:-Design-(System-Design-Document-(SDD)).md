@@ -5,13 +5,21 @@
 ### iv. References
 ### v. Overview
 # 2. Current software architecture
+   Our Application is going to work on Android Devices.It is being built on Android Studio and uses Databases.
 # 3. Proposed software architecture
 ### i. Overview
+We are using Android Studio with a database of SQLite. We have shown the subsystems below.
 ### ii. Subsystem decomposition
+
 ### iii. Hardware/software mapping
+Our application will take all info from server.When the User connects they will also connect to the server for the right up-to-date information.
 ### iv. Persistent data management
+The Application will use Android SQLite Database.So every registered User will be put into the Database.The Pictures will also be stored in the database.
 ### v. Access control and security
+Every use will have different username and password to access the system which will be held in a secure SQLite database.The App will check if every username and password is unique when registering for the system.The system will also guide you to make up a more secure password.
 ### vi. Global software control
+
 ### vii. Boundary conditions
+Every User will be able to check his/her own car if the work is finished or not. So users cant see each others information.
 # 4. Subsystem services
 # Glossary
