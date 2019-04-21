@@ -98,7 +98,11 @@ Every User will be able to check his/her own car if the work is finished or not.
 # 4. Subsystem services
 # Glossary
 Application: an executable program (which can be either compiled or scripted) that interacts with the project interface.
+
 admin: waiting for the user action.
+
 user: user is a selective.
+
 Fact:A fact is associated with a specific job and has an name and an associated choosen.
+
 Job:A job is associated with a specific project and is a collection of data associated with a run of an application.
