@@ -84,7 +84,7 @@ This document has 5 sections. First one is introduction section which includes p
 ### i. Overview
 We are using Android Studio with a database of SQLite. We have shown the subsystems below.
 ### ii. Subsystem decomposition
-
+![](https://cdn.discordapp.com/attachments/384330057616719872/570201421044252692/ab.png)
 ### iii. Hardware/software mapping
 Our application will take all info from server.When the User connects they will also connect to the server for the right up-to-date information.
 ### iv. Persistent data management
