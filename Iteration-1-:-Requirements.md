@@ -1,1 +1,22 @@
-sss
+ ## Team Members:
+
+
+## Table of Contents:
+* Vision Statement
+* Feature List
+* Domain Analysis
+* UML Use Case Diagram
+* UI Sketches
+* Key Use Cases
+* Architecture
+* Vision Statement
+
+Our purpose is to create a mobile application for spare part. The main destintion is selling spare parts needs in the cars of customers. Most of the purchased materials are thrown aside without using properly. With this app, the company will be able to sell spare parts.
+## Feature List
+
+ ###   Menu Point
+* The app has a menu point for taking general information about company and see on the map.
+
+### Social media and Message Panel
+* The seller and the company can communicate each other through this panel.
+## Domain Analysis
