@@ -20,3 +20,9 @@ Our purpose is to create a mobile application for spare part. The main destintio
 ### Social media and Message Panel
 * The seller and the company can communicate each other through this panel.
 ## Domain Analysis
+
+
+## UML Use Case Diagram
+![](https://camo.githubusercontent.com/5daf7a7d7b821d5b6acce6361834677b65604f20/68747470733a2f2f692e696d6779756b6c652e636f6d2f323031392f30342f30372f41503141742e6a7067)
+## UI Sketches
+
