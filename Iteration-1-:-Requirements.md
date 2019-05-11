@@ -1,5 +1,12 @@
  ## Team Members:
 
+Mustafa Demirman
+
+Emre Doğan Çakır
+
+Burak Alım
+
+Doğukan Karatop
 
 ## Table of Contents:
 * Vision Statement
