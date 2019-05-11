@@ -4,9 +4,9 @@ Mustafa Demirman
 
 Emre Doğan Çakır
 
-Burak Alım
-
 Doğukan Karatop
+
+Burak Alım
 
 ## Table of Contents:
 * Vision Statement
