@@ -1,12 +1,12 @@
 ## Team Members:
 
-Mustafa Demirman
+**Mustafa Demirman - 201211018**
 
-Emre Doğan Çakır
+**Emre Doğan Çakır - 201311011**
 
-Doğukan Karatop
+**Doğukan Karatop - 201211030**
 
-Burak Alım
+**Burak Alım - 201211301**
 
 ## Table of Contents:
 * Vision Statement
